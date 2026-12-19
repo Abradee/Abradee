@@ -2,7 +2,7 @@
 
 **im abradee!**
 
-I'm primarily a backend developer, but I also make and contribute to all kinds of projects. At the moment I have been developing a lot of Minecraft plugins. If you have a question, you can contact me at `abradee@proton.me`
+I'm a developer that does all kinds of projects. I like to do Minecraft plugins, backend stuff, and also apps. If you have a question, you can contact me at `abradee@proton.me`
 <br clear="both">
 
 ### im working on...
